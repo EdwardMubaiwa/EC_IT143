@@ -1,8 +1,8 @@
 /*
 IT 143 - 6.2 User Defined Functions and Triggers
 Fun with Functions - Script 5
-Author: Davies Gotosa
-Date: December 2026
+Author: Edward Mubiawa
+Date: 4 December 2026
 
 Purpose:
 Create a scalar function that extracts the first name
